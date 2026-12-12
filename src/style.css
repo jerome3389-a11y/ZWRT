@@ -319,6 +319,12 @@
   .chart-bar i { display: block; height: 100%; background: var(--blue); border-radius: 4px; }
   .chart-cap { margin: 8px 0 0; font-size: 14px; color: var(--text-2); }
 
+  /* ---------- 实机截图 ---------- */
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1200px; }
+  .shots figure { margin: 0; }
+  .shots img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+  .shots figcaption { margin-top: 12px; font-size: 14px; color: var(--text-2); }
+
   /* ---------- 历史：日期 + 事实，一行一条 ---------- */
   .history { list-style: none; border-top: 1px solid var(--line); margin-top: 40px; max-width: 1200px; }
   .history li {
@@ -428,6 +434,7 @@
     .menu { min-width: 168px; }
     .btn-small { padding: 6px 12px; font-size: 12px; }
     .cards { grid-template-columns: 1fr; }
+    .shots { grid-template-columns: 1fr; }
     section { padding: 72px 20px; }
     .hero { padding: 96px 20px 72px; }
     .history li { flex-direction: column; gap: 4px; }
